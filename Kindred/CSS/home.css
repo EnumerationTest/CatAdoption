@@ -34,7 +34,7 @@ body {
     left: 0;
     width: 140px;
     height: 100%;
-    backdrop-filter: blur(6px);
+    background: linear-gradient (to right, white, rgba(0, 0, 0));
 }
 
 .blur-right {
@@ -43,7 +43,7 @@ body {
     right: 0;
     width: 140px;
     height: 100%;
-    backdrop-filter: blur(6px);
+    background: linear-gradient (to left, white, rgba(0, 0, 0));
 }
 
 @keyframes slide {
